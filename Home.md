@@ -1,0 +1,3 @@
+- join the class Slack here: https://parsonsrecursive-sp17.slack.com
+- sign-up using your newschool.edu e-mail address
+- we will use this for all class communications, instead of e-mail
