@@ -15,7 +15,7 @@ homework goes below here
 
 # WEEK 1, due Feb 3rd
 - from now on, bring a laptop to class
-- install the latest Unity (v5.5) on your laptop; MAC USERS, MAKE SURE YOU INSTALL THE WINDOWS BUILD TARGET
+- install the latest Unity (v5.5) on your laptop; **MAKE SURE YOU INSTALL THE ANDROID BUILD TARGET, WE WILL NEED IT LATER FOR GEARVR**
 - sign-up to the class Slack (link at the top)
 
 ![](http://www.lcarscom.net/holodeck1.gif)
