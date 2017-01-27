@@ -18,7 +18,7 @@ homework goes below here
 - install the latest Unity (v5.5) on your laptop; MAC USERS, MAKE SURE YOU INSTALL THE WINDOWS BUILD TARGET
 - sign-up to the class Slack (link at the top)
 
-![](https://camo.githubusercontent.com/1d4268836bb77a2669542903ec293ee57901ba0d/687474703a2f2f666163756c74792e77617368696e67746f6e2e6564752f736d636f68656e2f3332302f706c61746f73636176652e676966)
+![](http://www.lcarscom.net/holodeck1.gif)
 
 - watch Star Trek The Next Generation episode 1x15 “11001001” (available on Netflix, Hulu, and the "internet")
 - be prepared to discuss the following questions:
