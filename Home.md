@@ -13,6 +13,8 @@ OUR VR EQUIPMENT OPTIONS
 homework goes below here
 ***
 
+![](http://lauren6thsje.weebly.com/uploads/2/3/0/2/23022772/5965716_orig.jpg)
+
 # WEEK 2, due Feb 10
 - read The Veldt by Ray Bradbury http://www.veddma.com/veddma/Veldt.htm
 - exercise: build a 3D "veldt" in Unity
