@@ -16,7 +16,11 @@ homework goes below here
 ![](http://lauren6thsje.weebly.com/uploads/2/3/0/2/23022772/5965716_orig.jpg)
 
 # WEEK 2, due Feb 10
-- read The Veldt by Ray Bradbury http://www.veddma.com/veddma/Veldt.htm
+- read The Veldt by Ray Bradbury http://www.veddma.com/veddma/Veldt.htm ... be ready to discuss:
+   - this story was published in 1950; what was the popular technology of the 1950s? why are we reading it now?
+   - why is it called a Nursery? how do you program the Nursery?
+   - why does the story focus on a veldt? why not the arctic, or a desert? why do you think the author used a veldt?
+   - what do you think is the point of the story?
 - exercise: build a 3D "veldt" in Unity
    - research what a veldt looks like, maybe google image search it?
    - create a virtual veldt in Unity, using the [Terrain tool](https://docs.unity3d.com/Manual/script-Terrain.html) (hint: to get grass and trees, go to Assets > Import Package > Environment ... you can get additional free 3D assets on the [Unity Asset Store](https://www.assetstore.unity3d.com))
