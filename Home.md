@@ -13,6 +13,16 @@ OUR VR EQUIPMENT OPTIONS
 homework goes below here
 ***
 
+# WEEK 2, due Feb 10
+- read The Veldt by Ray Bradbury 
+
+
+
+
+
+***
+***
+
 # WEEK 1, due Feb 3rd
 - from now on, bring a laptop to class
 - install the latest Unity (v5.5) on your laptop; **MAKE SURE YOU INSTALL THE ANDROID BUILD TARGET, WE WILL NEED IT LATER FOR GEARVR**
