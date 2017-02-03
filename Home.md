@@ -18,13 +18,13 @@ homework goes below here
 # WEEK 2, due Feb 10
 - read The Veldt by Ray Bradbury http://www.veddma.com/veddma/Veldt.htm
 - exercise: build a 3D "veldt" in Unity
-   - research what a veldt looks like
-   - recreate it in Unity, using the [Terrain tool](https://docs.unity3d.com/Manual/script-Terrain.html) (hint: to get grass and trees, go to Assets > Import Package > Environment ... you can get additional free 3D assets on the [Unity Asset Store](https://www.assetstore.unity3d.com))
+   - research what a veldt looks like, maybe google image search it?
+   - create a virtual veldt in Unity, using the [Terrain tool](https://docs.unity3d.com/Manual/script-Terrain.html) (hint: to get grass and trees, go to Assets > Import Package > Environment ... you can get additional free 3D assets on the [Unity Asset Store](https://www.assetstore.unity3d.com))
    - add 3 sentences / quotes from the story to your scene, in the form of [Text UI objects on worldspace Canvas](https://www.youtube.com/watch?v=OD-p1eMsyrU) (e.g. floating text, floating in your world, as if it were a sign or poster)
    - import a [custom font](https://docs.unity3d.com/Manual/class-Font.html) for your Text UI, get fonts at dafont.com
    - add fog (check the bottom of the ["Lighting" tab in Unity](http://docs.unity3d.com/Manual/GlobalIllumination.html) )
-   - make a custom skybox [video tutorial HERE](https://www.youtube.com/watch?v=QT-6u6NLaus)
-   - add custom music (keep it school-appropriate!) [video tutorial HERE](https://www.youtube.com/watch?v=OvM5kW8PdGo)
+   - OPTIONAL: make a custom skybox [video tutorial HERE](https://www.youtube.com/watch?v=QT-6u6NLaus)
+   - OPTIONAL: go to freesound.org, find a good diegetic ambient sound to fit with your scene (e.g. the sound of wind, grass, trees, a lion growling...) and add it to your world
 
 
 
