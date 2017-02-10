@@ -17,10 +17,13 @@ homework goes below here
 
 # WEEK 3, due Feb 17
 - read ["A Brief History of Virtual Reality"](http://mycours.es/gamedesign2016/presentations/a-brief-history-of-virtual-reality/), and watch the videos too, they're pretty cool!! stuff that we'll discuss next week:
+
         - is cave painting / panorama / large-format painting ACTUALLY part of a tradition of VR?
         - is Disneyland a virtual reality? agree or disagree? why or why not?
         - moving images like scrolling panoramas / 3D movies / sensoramas == dignified respected art form? not really?... what do you think prevented wider adoption of those technologies?
+
 - build a *simple* non-VR "first person" mouse-look prototype inspired by one of the precedents from the Brief History of VR reading
+
         - up to you whether you want to add more interactions, but just standing there and "looking" around the scene is enough
         - what is interesting about a first person perspective?
         - how have people throughout history experienced perspective / embodiment in art?
