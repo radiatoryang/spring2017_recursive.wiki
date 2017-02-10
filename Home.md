@@ -22,7 +22,7 @@ homework goes below here
         - is Disneyland a virtual reality? agree or disagree? why or why not?
         - moving images like scrolling panoramas / 3D movies / sensoramas == dignified respected art form? not really?... what do you think prevented wider adoption of those technologies?
 
-- build a *simple* non-VR "first person" mouse-look prototype inspired by one of the precedents from the Brief History of VR reading
+- in Unity, build a *simple* non-VR "first person" mouse-look prototype inspired by one of the precedents from the Brief History of VR reading
 
         - up to you whether you want to add more interactions, but just standing there and "looking" around the scene is enough
         - what is interesting about a first person perspective?
