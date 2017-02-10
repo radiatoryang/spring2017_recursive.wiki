@@ -13,6 +13,15 @@ OUR VR EQUIPMENT OPTIONS
 homework goes below here
 ***
 
+![](http://mycours.es/gamedesign2016/files/2016/09/Cineorama-1900-1024x726.jpg)
+
+# WEEK 3, due Feb 17
+- read ["A Brief History of Virtual Reality"](http://mycours.es/gamedesign2016/presentations/a-brief-history-of-virtual-reality/), and watch the videos too, they're pretty cool!! stuff that we'll discuss next week:
+        - is cave painting / panorama / large-format painting ACTUALLY part of a tradition of VR?
+        - is Disneyland a virtual reality? agree or disagree? why or why not?
+        - moving images like scrolling panoramas / 3D movies / sensoramas == dignified respected art form? not really?... what do you think prevented wider adoption of those technologies?
+- build a simple first person prototype inspired by one of the precedents from the Brief History of VR reading
+
 ![](http://lauren6thsje.weebly.com/uploads/2/3/0/2/23022772/5965716_orig.jpg)
 
 # WEEK 2, due Feb 10
