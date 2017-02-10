@@ -20,7 +20,15 @@ homework goes below here
         - is cave painting / panorama / large-format painting ACTUALLY part of a tradition of VR?
         - is Disneyland a virtual reality? agree or disagree? why or why not?
         - moving images like scrolling panoramas / 3D movies / sensoramas == dignified respected art form? not really?... what do you think prevented wider adoption of those technologies?
-- build a simple first person prototype inspired by one of the precedents from the Brief History of VR reading
+- build a *simple* non-VR "first person" mouse-look prototype inspired by one of the precedents from the Brief History of VR reading
+        - up to you whether you want to add more interactions, but just standing there and "looking" around the scene is enough
+        - what is interesting about a first person perspective?
+        - how have people throughout history experienced perspective / embodiment in art?
+
+***
+
+***
+
 
 ![](http://lauren6thsje.weebly.com/uploads/2/3/0/2/23022772/5965716_orig.jpg)
 
