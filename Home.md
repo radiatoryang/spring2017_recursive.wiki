@@ -18,8 +18,9 @@ homework goes below here
 - are there any guidelines that strike you as "yes, perfect, this is so on point", and are there any that make you go "uhhhh no that's wrong"?
 - he's making an argument for "pre-vis" design methods, e.g. paper prototyping or something, before going into VR... do you think you would paper prototype your VR experiences? why / when / why not?
 
-## polish your Week 3 prototype and export to Gear VR
-- check out a Gear VR from the Parsons ERC, make sure your VR app works and launches
+## build a small simple Gaze interaction prototype, and export to Gear VR
+- either add Gaze interaction to a previous prototype (NOT the Veldt assignment), or make a new (small, simple) prototype to test a Gaze interaction
+- check out a Gear VR from the Parsons ERC, and test your VR app
 
 ### HOW TO BUILD OUT TO GEAR VR 
 1. On computer, download and install the Android Studio (1.6 GB) https://developer.android.com/studio/
