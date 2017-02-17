@@ -33,7 +33,7 @@ homework goes below here
 8. In Unity, link to Android SDK: go to Edit > Preferences > External Tools, and double-check the Android SDK / JDK / NDK file paths at the bottom.
 9. In Unity, switch to Android mode: go to File > Build Settings, and set Build Target to Android, with ASTC texture compression. (If you don't have Android Build Target, you must run the Unity installer again, and this time enable the checkbox for Android support)
 10. In Unity, turn on VR mode: go to Edit > Projects Settings > Player, scroll to bottom, and enable "Virtual Reality supported" checkbox.
-11. In Unity, add a scene to the build list, and then click build. It will hopefully work!
+11. In Unity, add at least scene to the build list, make sure your phone is connected, and then click build. It will hopefully work!!
 
 ***
 ***
