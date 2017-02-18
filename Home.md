@@ -25,13 +25,13 @@ homework goes below here
 ### HOW TO BUILD OUT TO GEAR VR 
 0. On computer, download and install the Java Development Kit (JDK) http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
 1. On computer, download and install the Android Studio (1.6 GB) https://developer.android.com/studio/
-2. On computer, run the Android Studio at least once to install the Android SDK (~1 GB)
+2. On computer, run the Android Studio at least once to install the Android SDK (~1 GB)... after it finishes, click Configure > SDK Manager, and install the Android 6.0 support too.
 3. On phone, enable Developer Mode: go to Settings menu > About, and tap "Build Number" 7 times
 4. On phone, enable USB debugging (Settings menu > Developer Options)
 5. Plug the phone into your computer
 6. On computer, get an Oculus account and generate an OSIG (Oculus Signature) file. https://dashboard.oculus.com/tools/osig-generator/
 7. In Unity, put the .OSIG file in **[your_project_folder]\Assets\Plugins\Android\assets\** (you can also have more than 1 OSIG file there)
-8. In Unity, link to Android SDK: go to Edit > Preferences > External Tools, and double-check the Android SDK / JDK / NDK file paths at the bottom.
+8. In Unity, link to Android SDK: go to Edit > Preferences > External Tools, and double-check the Android SDK / JDK file paths at the bottom.
 9. In Unity, switch to Android mode: go to File > Build Settings, and set Build Target to Android, with ASTC texture compression. (If you don't have Android Build Target, you must run the Unity installer again, and this time enable the checkbox for Android support)
 10. In Unity, turn on VR mode: go to Edit > Projects Settings > Player, scroll to bottom, and enable "Virtual Reality supported" checkbox.
 11. In Unity, add at least scene to the build list, make sure your phone is connected, and then click build. It will hopefully work!!
