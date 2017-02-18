@@ -23,6 +23,7 @@ homework goes below here
 - check out a Gear VR from the Parsons ERC, and test your VR app
 
 ### HOW TO BUILD OUT TO GEAR VR 
+0. On computer, download and install the Java Development Kit (JDK) http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
 1. On computer, download and install the Android Studio (1.6 GB) https://developer.android.com/studio/
 2. On computer, run the Android Studio at least once to install the Android SDK (~1 GB)
 3. On phone, enable Developer Mode: go to Settings menu > About, and tap "Build Number" 7 times
