@@ -24,6 +24,7 @@ homework goes below here
 
 ### HOW TO BUILD OUT TO GEAR VR 
 It is very annoying to setup at first, especially on Windows... but once you get it working, it will work. Be patient and make sure you do every step.
+
 0. On computer, download and install the Java Development Kit (JDK) http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
 1. On computer, download and install the Android Studio (1.6 GB) https://developer.android.com/studio/
 2. On computer, run the Android Studio at least once to install the Android SDK (~1 GB)... after it finishes, click Configure > SDK Manager, and install the Android 6.0 support too.
