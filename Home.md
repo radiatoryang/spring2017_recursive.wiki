@@ -32,11 +32,11 @@ It is very annoying to setup at first, especially on Windows... but once you get
 4. On phone, enable USB debugging (Settings menu > Developer Options)
 5. Plug the phone into your computer
 6. On computer, get an Oculus account and generate an OSIG (Oculus Signature) file. https://dashboard.oculus.com/tools/osig-generator/
-7. In Unity, put the .OSIG file in **[your_project_folder]\Assets\Plugins\Android\assets\** (you can also have more than 1 OSIG file there)
+7. In Unity, put the .OSIG file in **[your_project_folder]\Assets\Plugins\Android\assets\** (you can also have more than 1 OSIG file there, for testing on multiple phones)
 8. In Unity, link to Android SDK: go to Edit > Preferences > External Tools, and double-check the Android SDK / JDK file paths at the bottom.
 9. In Unity, switch to Android mode: go to File > Build Settings, and set Build Target to Android, with ASTC texture compression. (If you don't have Android Build Target, you must run the Unity installer again, and this time enable the checkbox for Android support)
 10. In Unity, turn on VR mode: go to Edit > Projects Settings > Player, scroll to bottom, and enable "Virtual Reality supported" checkbox.
-11. In Unity, add at least scene to the build list, make sure your phone is connected, and then click build. It will hopefully work!!
+11. In Unity, add at least scene to the build list, make sure your phone is connected, and then click Build And Run. It will hopefully compile a .APK, and send it to the phone. Hopefully it works for you!
 12. (optional) on phone, activate Gear VR Developer Mode, which lets you test without using a Gear VR headset. https://developer3.oculus.com/documentation/mobilesdk/latest/concepts/mobile-troublesh-device-run-app-outside/
 13. IMPORTANT: In Unity VR, the Main Camera is automatically controlled by head tracking. The HMD orientation will always override your code.
 
