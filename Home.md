@@ -13,6 +13,21 @@ OUR VR EQUIPMENT OPTIONS
 homework goes below here
 ***
 
+# week 5 homework
+- get in a group of 2-4 and talk about what you'd like to make?
+- you have about 2 weeks, this should be a small prototype, the size/scope of 2-3 homework assignments
+- the questions you're trying to answer with this prototype:
+   - what is your idea exactly? be specific
+   - does your idea "work in VR"?
+   - do you like working together as a group? do you want to continue for the final?
+- once you have a group / plan, make a Slack channel on your class Slack to organize and collaborate, and invite me into it on slack
+ 
+NEXT WEEK, 3/2
+- using the 360 camera, photospheres and video
+
+***
+***
+
 # WEEK 4, due Feb 24
 ## watch VR design guidelines from Mike Alger for Google: ["VR Interface Design Pre-Visualisation Methods"](https://www.youtube.com/watch?v=id86HeV-Vb8), be ready to discuss:
 - are there any guidelines that strike you as "yes, perfect, this is so on point", and are there any that make you go "uhhhh no that's wrong"?
