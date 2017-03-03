@@ -22,7 +22,7 @@ homework goes below here
    - do you like working together as a group? do you want to continue for the final?
 - once you have a group / plan, make a Slack channel on your class Slack to organize and collaborate, and invite me into it on slack
  
-NEXT WEEK, 3/2
+NEXT WEEK, 3/3
 - using the 360 camera, photospheres and video
 
 ***
