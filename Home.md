@@ -13,6 +13,97 @@ OUR VR EQUIPMENT OPTIONS
 homework goes below here
 ***
 
+# Photosphere how-to
+- you can use other peoples' photospheres (e.g. SphereShare.net, HDR Labs)
+   - examples: https://drive.google.com/drive/u/0/folders/0Bx2k1bqMoviiWW9hQ2ktM05zVk0
+   - or to download photosphere textures at SphereShare.net, just use a URL like http://sphereshare.net/SphereShareServer/www/spheres/[IMAGE_ID].jpg -- where [IMAGE_ID] is the hexadecimal hash at the end of a sphere's URL, like "ba9687a32a980c104c6a32266ee48fb8"
+- or, make your own photosphere using a 360 camera or an app on your phone...
+
+#### step 1: get "Google Street View" photosphere app for your phone
+
+IOS: https://itunes.apple.com/us/app/photo-sphere-camera/id904418768
+ANDROID: https://play.google.com/store/apps/details?id=com.google.android.street&hl=en
+
+#### step 2: configure Street View's app settings 
+enable "Save To Album" (or "Save to Camera Roll")
+
+#### step 3: make photospheres
+http://geojournalism.org/2015/02/create-immersive-photo-experiences-with-google-photo-sphere/
+https://support.google.com/maps/answer/6273385?hl=en
+
+#### step 4: e-mail yourself the JPG, or save it Dropbox or Google Photo or whatever
+
+#### step 5: bring the JPG into Unity
+
+#### step 6: in Unity, drag and drop the photosphere textre onto a 3D Sphere gameObject in the Scene tab
+
+#### step 7: configure Sphere material: set sphere's material shader to "Unlit/Photosphere" 
+<pre>
+// Unlit shader. Simplest possible textured shader.
+// - no lighting
+
+Shader "Unlit/Photosphere" {
+Properties {
+    _MainTex ("Base (RGB)", 2D) = "white" {}
+}
+
+SubShader {
+    Tags { "RenderType"="Opaque" }
+    LOD 100
+
+    // hide the front of a polygon, only show the back of a polygon
+    Cull Front
+    
+    Pass {  
+        CGPROGRAM
+            #pragma vertex vert
+            #pragma fragment frag
+            #pragma multi_compile_fog
+            
+            #include "UnityCG.cginc"
+
+            struct appdata_t {
+                float4 vertex : POSITION;
+                float2 texcoord : TEXCOORD0;
+            };
+
+            struct v2f {
+                float4 vertex : SV_POSITION;
+                half2 texcoord : TEXCOORD0;
+                UNITY_FOG_COORDS(1)
+            };
+
+            sampler2D _MainTex;
+            float4 _MainTex_ST;
+            
+            v2f vert (appdata_t v)
+            {
+                v2f o;
+                o.vertex = mul(UNITY_MATRIX_MVP, v.vertex);
+                o.texcoord = TRANSFORM_TEX(v.texcoord, _MainTex);
+                UNITY_TRANSFER_FOG(o,o.vertex);
+                return o;
+            }
+            
+            fixed4 frag (v2f i) : SV_Target
+            {
+                fixed4 col = tex2D(_MainTex, i.texcoord);
+                UNITY_APPLY_FOG(i.fogCoord, col);
+                UNITY_OPAQUE_ALPHA(col.a);
+                return col;
+            }
+        ENDCG
+    }
+}
+
+}
+</pre>
+
+#### step 8: put a camera inside the sphere, test in VR, make sure it works
+
+***
+***
+
 # week 5 homework
 - get in a group of 2-4 and talk about what you'd like to make?
 - you have about 2 weeks, this should be a small prototype, the size/scope of 2-3 homework assignments
