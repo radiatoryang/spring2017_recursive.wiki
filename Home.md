@@ -13,6 +13,14 @@ OUR VR EQUIPMENT OPTIONS
 homework goes below here
 ***
 
+# week 6-8 homework
+iterate on midterm projects
+- March 10: get feedback, hopefully have a starting prototype
+- March 17: last round of playtests
+
+***
+***
+
 # Photosphere how-to
 - you can use other peoples' photospheres (e.g. SphereShare.net, HDR Labs)
    - examples: https://drive.google.com/drive/u/0/folders/0Bx2k1bqMoviiWW9hQ2ktM05zVk0
