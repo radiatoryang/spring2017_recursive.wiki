@@ -13,6 +13,38 @@ OUR VR EQUIPMENT OPTIONS
 homework goes below here
 ***
 
+# WEEK 9 HOMEWORK, due April 7
+- decide on final project
+- watch Ways of Seeing pt 2 https://www.youtube.com/watch?v=m1GI8mNU5Sg
+    - what is the difference between "naked" and "nude"? (3:55) what do they mean by "nudity is a disguise"? (9:00) (17:54-19:03)
+    - what is the hypocrisy of the vanity / mirror? (7:55)
+    - they talk about idealism / realism / "unreal" / photographs... what is their point, and do you agree? (15:05-17:05)
+
+## FINAL PROJECT
+- do you want to expand on your midterm project, or try a new idea?
+- do you want to work in the same group, or try a new group?
+- if you want to form a new group with someone else to explore a new idea, that's OK, we're adults, don't take it personally
+
+### IF YOU WANT TO KEEP WORKING ON THE SAME PROJECT:
+- did the project work?
+- what were the project's strengths and weaknesses?
+- what do you want to focus on for the next 6 weeks?
+- we will focus more on polish and details
+	
+### IF YOU WANT TO TRY WORKING IN A NEW GROUP:
+- thank your current group, shake hands and smile
+- form a new group with another classmate
+
+### IF YOU WANT TO TRY A NEW PROJECT:
+- come up with a new (rough) idea by the end of today
+
+### UNITY 5.6 IS RELEASED https://blogs.unity3d.com/2017/03/31/5-6-is-now-available-and-completes-the-unity-5-cycle/
+- has new "VideoPlayer" support, great for 360 video (Android not supported yet)
+- has new automatic Cardboard / Daydream support, faster optimized performance, no plugins required (but iOS Cardboard not supported yet)
+- only upgrade to Unity 5.6 if your entire team agrees to upgrade (or install 5.6 to a separate folder, so you can use multiple versions of Unity)
+
+***
+
 # MIDTERM DELIVERABLE due 3/24, work-in-progress video of VR project
 - example: https://www.youtube.com/watch?v=p0YxzgQG2-E
 - "proof of concept" 3-5 minute tech demo video, in-VR... as you demo, you should narrate aloud:
