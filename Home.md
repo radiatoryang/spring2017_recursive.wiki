@@ -10,6 +10,16 @@ OUR VR EQUIPMENT OPTIONS
 homework goes below here
 ***
 
+# WEEK 10 HOMEWORK, due April 14
+- iterate on final project, have something ready for classmates to test
+- read excerpt from "Narrative As Virtual Reality" by Marie-Laure Ryan, ch. 1: "The Two (And Thousand) Faces of Virtual"... PDF excerpt is in the Slack
+    - what is Baudrillard's idea of "simulacrum" and what does it to do to reality? (pg. 29)
+    - does Ryan like or dislike Baudrillard's theory? (pg. 34)
+    - what is Levy's idea of "virtualization"? (pg. 36-37)
+    - does Ryan like or dislike Levy's theory? (pg. 38)
+
+***
+
 # WEEK 9 HOMEWORK, due April 7
 - decide on final project
 - watch Ways of Seeing pt 2 https://www.youtube.com/watch?v=m1GI8mNU5Sg
