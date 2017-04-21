@@ -10,6 +10,16 @@ OUR VR EQUIPMENT OPTIONS
 homework goes below here
 ***
 
+<!--
+# WEEK 12 HOMEWORK, due April 28
+- read Hamlet on the Holodeck (Janet Murray) ch. 4: "immersion"
+    - what is immersion?
+    - according to Murray, what is immersive about the Jurassic Park ride at Universal Studios? (https://www.youtube.com/watch?v=dO31qha0gLQ)
+
+-->
+
+***
+
 # WEEK 11 HOMEWORK, due April 21
 - iterate on final project
 - prepare for playtest!!
