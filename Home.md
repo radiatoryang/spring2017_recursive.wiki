@@ -18,6 +18,15 @@ homework goes below here
 
 -->
 
+# FINAL DELIVERABLE due May 19... video documentation of your VR project
+- example: https://www.youtube.com/watch?v=p0YxzgQG2-E
+- "proof of concept" 3-5 minute tech demo video, in-VR... as you demo, you should narrate aloud:
+    - what is the project concept? what questions did you want to investigate via this prototype?
+    - what were the problems you faced in prototyping it? did you solve those problems? if so, how?
+- upload the video to YouTube or Vimeo, and link to it in the class Slack #general channel
+- OTHER RECORDING OPTIONS: use QuickTime; or if everything else fails, have someone else record you on their phone
+- MAC OSX USERS: to get desktop audio into OBS, make sure you get the Soundflower plugin
+
 ***
 
 # WEEK 11 HOMEWORK, due April 21
