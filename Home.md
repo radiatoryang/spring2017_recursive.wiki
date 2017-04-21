@@ -10,6 +10,12 @@ OUR VR EQUIPMENT OPTIONS
 homework goes below here
 ***
 
+# WEEK 11 HOMEWORK, due April 21
+- iterate on final project
+- prepare for playtest!!
+
+***
+
 # WEEK 10 HOMEWORK, due April 14
 - iterate on final project, have something ready for classmates to test
 - read excerpt from "Narrative As Virtual Reality" by Marie-Laure Ryan, ch. 1: "The Two (And Thousand) Faces of Virtual"... PDF excerpt is in the Slack
