@@ -10,13 +10,11 @@ OUR VR EQUIPMENT OPTIONS
 homework goes below here
 ***
 
-<!--
 # WEEK 12 HOMEWORK, due April 28
 - read Hamlet on the Holodeck (Janet Murray) ch. 4: "immersion"
     - what is immersion?
     - according to Murray, what is immersive about the Jurassic Park ride at Universal Studios? (https://www.youtube.com/watch?v=dO31qha0gLQ)
-
--->
+    - according to Murray, what is immersive about the barn scene in "The Witness" (1985) with Harrison Ford? (https://www.youtube.com/watch?v=vKM0nH6-NnI)
 
 # FINAL DELIVERABLE due May 19... video documentation of your VR project
 - example: https://www.youtube.com/watch?v=p0YxzgQG2-E
